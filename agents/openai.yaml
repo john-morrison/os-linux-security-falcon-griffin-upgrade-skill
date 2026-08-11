@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oracle Linux Security Upgrade"
+  short_description: "Upgrade OL, Falcon, and GRIFFIN safely"
+  default_prompt: "Use $ol-linux-security-upgrade to assess, upgrade, and validate an Oracle Linux host with Falcon and GRIFFIN."
